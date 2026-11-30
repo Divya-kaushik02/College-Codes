@@ -1,0 +1,11 @@
+# include<stdio.h>
+int main(){
+    int a; // Variable declaration
+    a = 6; // variable intialization
+    printf(" The output of this program is %d",a); 
+    return 0; /* 
+    program  : variables
+    author : divya
+    date : 1 nov 2026
+    */
+}
